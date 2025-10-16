@@ -1,0 +1,56 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "三亚",
+      "description": "阳光海滩，椰风海韵的度假胜地",
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "price": 2999,
+      "rating": 4.8,
+      "features": ["海滩", "度假村", "水上运动"],
+      "location": "海南省三亚市"
+    },
+    {
+      "id": 2,
+      "name": "丽江",
+      "description": "古城风韵，雪山湖泊的人间仙境",
+      "imageUrl": "https://images.unsplash.com/photo-1558931669-d6d99ad0fc6e",
+      "price": 1999,
+      "rating": 4.7,
+      "features": ["古城", "雪山", "民族文化"],
+      "location": "云南省丽江市"
+    },
+    {
+      "id": 3,
+      "name": "张家界",
+      "description": "峰林奇观，自然与人文的完美融合",
+      "imageUrl": "https://images.unsplash.com/photo-1513977055326-8ae06cf8819a",
+      "price": 2499,
+      "rating": 4.6,
+      "features": ["森林公园", "玻璃栈道", "溶洞"],
+      "location": "湖南省张家界市"
+    }
+  ],
+  "bookings": [],
+  "featured": [
+    {
+      "id": 1,
+      "title": "三亚双飞6日游",
+      "description": "含机票+酒店+接送",
+      "price": 3999,
+      "duration": "6天5晚",
+      "rating": 4.8,
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff"
+    },
+    {
+      "id": 2,
+      "title": "丽江古城休闲游",
+      "description": "含住宿+景点门票",
+      "price": 2999,
+      "duration": "4天3晚",
+      "rating": 4.7,
+      "imageUrl": "https://images.unsplash.com/photo-1558931669-d6d99ad0fc6e"
+    }
+  ]
+}
+
